@@ -37,6 +37,7 @@ const texts = {
         colophon7_2: "Lietuvos kultūros taryba, Lietuva",
         colophon7_3: "Mondriaan fondas, Nyderlandai",
         colophon7_4: "Zuydo taikomųjų mokslų universitetas, Nyderlandai",
+        colophon7_5: "Hustinx fondas, Nyderlandai",
     },
     en: {
         colophon1: "Un/shield is an artwork specially developed for Europos Parkas. It consists of three open structures placed at some distance from each other throughout the park.",
@@ -52,6 +53,7 @@ const texts = {
         colophon7_2: "Mondriaan Fund, Netherlands",
         colophon7_3: "Lithuanian Council for Culture, Lithuania",
         colophon7_4: "Zuyd University of Applied Sciences, Netherlands",
+        colophon7_5: "Hustinx Foundation, Netherlands",
     },
     nl: {
         colophon1: "Un/shield is een kunstwerk die speciaal voor Europos Parkas ontwikkeld is. Het bestaat uit drie open constructies die op enige afstand van elkaar door het park geplaatst is.",
@@ -67,6 +69,7 @@ const texts = {
         colophon7_2: "Mondriaan Fonds, Nederland",
         colophon7_3: "Litouwse Raad voor Cultuur, Litouwen",
         colophon7_4: "Zuyd University of Applied Sciences, Nederland",
+        colophon7_5: "Hustinx Stichting, Nederland",
     }
 }
 
